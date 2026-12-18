@@ -1,0 +1,30 @@
+{"phase": 1, "step": 1, "phase_step": 1, "ce": 7.102720737457275, "kl": 10.846567153930664, "loss": 7.102992057800293, "beta": 2.5e-05, "lr": 1.1999995887665421e-05, "elapsed_seconds": 12.028747200005455}
+{"phase": 1, "step": 200, "phase_step": 200, "ce": 1.257505178451538, "kl": 63.89301681518555, "loss": 1.5769702196121216, "beta": 0.005, "lr": 0.0005918221983093763, "elapsed_seconds": 17.90804070000013}
+{"phase": 1, "step": 300, "phase_step": 300, "validation": {"sample_ce_nats_per_token": 0.32659962330184583, "mean_ce_nats_per_token": 0.20773817439282127, "kl_nats_per_token": 44.14175617113308}}
+{"phase": 1, "step": 400, "phase_step": 400, "ce": 0.13067275285720825, "kl": 30.553030014038086, "loss": 0.4362030327320099, "beta": 0.01, "lr": 0.0005678460969082653, "elapsed_seconds": 23.728738300007535}
+{"phase": 1, "step": 600, "phase_step": 600, "ce": 0.08314048498868942, "kl": 19.934560775756836, "loss": 0.38215890526771545, "beta": 0.015, "lr": 0.0005297056274847714, "elapsed_seconds": 29.26558940000541}
+{"phase": 1, "step": 600, "phase_step": 600, "validation": {"sample_ce_nats_per_token": 0.06153787300523739, "mean_ce_nats_per_token": 0.00740641174847397, "kl_nats_per_token": 20.073395017562117}}
+{"phase": 1, "step": 800, "phase_step": 800, "ce": 0.06722119450569153, "kl": 17.097412109375, "loss": 0.40916943550109863, "beta": 0.02, "lr": 0.00047999999999999996, "elapsed_seconds": 34.775251700004446}
+{"phase": 1, "step": 900, "phase_step": 900, "validation": {"sample_ce_nats_per_token": 0.043233204123659656, "mean_ce_nats_per_token": 0.00334736104088765, "kl_nats_per_token": 16.763719515293676}}
+{"phase": 1, "step": 1000, "phase_step": 1000, "ce": 0.056646574288606644, "kl": 15.73469066619873, "loss": 0.37134039402008057, "beta": 0.02, "lr": 0.00042211657082460497, "elapsed_seconds": 40.73808650000137}
+{"phase": 1, "step": 1200, "phase_step": 1200, "ce": 0.04829689860343933, "kl": 15.43734359741211, "loss": 0.3570437729358673, "beta": 0.02, "lr": 0.00036, "elapsed_seconds": 46.503281700002844}
+{"phase": 1, "step": 1200, "phase_step": 1200, "validation": {"sample_ce_nats_per_token": 0.04016823121625797, "mean_ce_nats_per_token": 0.002305190953051329, "kl_nats_per_token": 15.413150982380968}}
+{"phase": 1, "step": 1400, "phase_step": 1400, "ce": 0.05538335070014, "kl": 14.840603828430176, "loss": 0.3521954119205475, "beta": 0.02, "lr": 0.00029788342917539507, "elapsed_seconds": 51.76784139999654}
+{"phase": 1, "step": 1500, "phase_step": 1500, "validation": {"sample_ce_nats_per_token": 0.03379006991852271, "mean_ce_nats_per_token": 0.002068353037594493, "kl_nats_per_token": 14.862613142521464}}
+{"phase": 1, "step": 1600, "phase_step": 1600, "ce": 0.052687861025333405, "kl": 14.666438102722168, "loss": 0.34601661562919617, "beta": 0.02, "lr": 0.00023999999999999992, "elapsed_seconds": 56.9105503000028}
+{"phase": 1, "step": 1800, "phase_step": 1800, "ce": 0.05686454102396965, "kl": 14.344738006591797, "loss": 0.34375929832458496, "beta": 0.02, "lr": 0.0001902943725152286, "elapsed_seconds": 62.207357699997374}
+{"phase": 1, "step": 1800, "phase_step": 1800, "validation": {"sample_ce_nats_per_token": 0.03356362245196683, "mean_ce_nats_per_token": 0.0019498127444180925, "kl_nats_per_token": 14.40445872495772}}
+{"phase": 1, "step": 2000, "phase_step": 2000, "ce": 0.05510269105434418, "kl": 14.39488410949707, "loss": 0.3430003523826599, "beta": 0.02, "lr": 0.00015215390309173475, "elapsed_seconds": 67.74366279999958}
+{"phase": 1, "step": 2100, "phase_step": 2100, "validation": {"sample_ce_nats_per_token": 0.03102208883504618, "mean_ce_nats_per_token": 0.0019133417743303126, "kl_nats_per_token": 14.197890538612267}}
+{"phase": 1, "step": 2200, "phase_step": 2200, "ce": 0.05497989431023598, "kl": 14.190047264099121, "loss": 0.33878082036972046, "beta": 0.02, "lr": 0.0001281778016906236, "elapsed_seconds": 73.0049113999994}
+{"phase": 1, "step": 2400, "phase_step": 2400, "ce": 0.04843065142631531, "kl": 14.044303894042969, "loss": 0.32931673526763916, "beta": 0.02, "lr": 0.00011999999999999999, "elapsed_seconds": 78.29136420000577}
+{"phase": 1, "step": 2400, "phase_step": 2400, "validation": {"sample_ce_nats_per_token": 0.03044720385836674, "mean_ce_nats_per_token": 0.0017154211808067274, "kl_nats_per_token": 13.983137622772214}}
+{"phase": 2, "step": 2401, "phase_step": 1, "ce": 0.03011728823184967, "kl": 14.01292896270752, "loss": 0.3103758692741394, "beta": 0.02, "lr": 9.999969157525884e-06, "elapsed_seconds": 78.47917289999896}
+{"phase": 2, "step": 2600, "phase_step": 200, "ce": 0.045792579650878906, "kl": 13.994278907775879, "loss": 0.32567813992500305, "beta": 0.02, "lr": 0.00017656854249492381, "elapsed_seconds": 83.88390600000275}
+{"phase": 2, "step": 2600, "phase_step": 200, "validation": {"sample_ce_nats_per_token": 0.030475497974660256, "mean_ce_nats_per_token": 0.0018080624626229524, "kl_nats_per_token": 13.920980632886693}}
+{"phase": 2, "step": 2800, "phase_step": 400, "ce": 0.04713313281536102, "kl": 13.678890228271484, "loss": 0.3207109570503235, "beta": 0.02, "lr": 0.00012000000000000003, "elapsed_seconds": 89.21086849999847}
+{"phase": 2, "step": 2800, "phase_step": 400, "validation": {"sample_ce_nats_per_token": 0.032478327432937396, "mean_ce_nats_per_token": 0.0017194242305817143, "kl_nats_per_token": 13.656401940776636}}
+{"phase": 2, "step": 3000, "phase_step": 600, "ce": 0.04417571797966957, "kl": 13.39602279663086, "loss": 0.31209617853164673, "beta": 0.02, "lr": 6.34314575050762e-05, "elapsed_seconds": 95.39571559999604}
+{"phase": 2, "step": 3000, "phase_step": 600, "validation": {"sample_ce_nats_per_token": 0.03316071397293307, "mean_ce_nats_per_token": 0.0016642750160415097, "kl_nats_per_token": 13.485498929808443}}
+{"phase": 2, "step": 3200, "phase_step": 800, "ce": 0.034338418394327164, "kl": 13.337798118591309, "loss": 0.3010943830013275, "beta": 0.02, "lr": 4e-05, "elapsed_seconds": 101.11555010000302}
+{"phase": 2, "step": 3200, "phase_step": 800, "validation": {"sample_ce_nats_per_token": 0.034406983683350274, "mean_ce_nats_per_token": 0.001657445292425075, "kl_nats_per_token": 13.33601880610121}}

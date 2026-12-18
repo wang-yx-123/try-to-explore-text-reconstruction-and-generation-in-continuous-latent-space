@@ -1,0 +1,30 @@
+{"phase": 1, "step": 1, "phase_step": 1, "ce": 7.081239700317383, "kl": 11.054021835327148, "loss": 7.081516265869141, "beta": 2.5e-05, "lr": 1.1999995887665421e-05, "elapsed_seconds": 0.023360200008028187}
+{"phase": 1, "step": 200, "phase_step": 200, "ce": 1.0187445878982544, "kl": 57.75859832763672, "loss": 1.30753755569458, "beta": 0.005, "lr": 0.0005918221983093763, "elapsed_seconds": 4.952600600008736}
+{"phase": 1, "step": 300, "phase_step": 300, "validation": {"sample_ce_nats_per_token": 0.3082310562082041, "mean_ce_nats_per_token": 0.19834696877307276, "kl_nats_per_token": 38.711433840153745}}
+{"phase": 1, "step": 400, "phase_step": 400, "ce": 0.14313195645809174, "kl": 27.25574493408203, "loss": 0.4156894087791443, "beta": 0.01, "lr": 0.0005678460969082653, "elapsed_seconds": 10.012366199996904}
+{"phase": 1, "step": 600, "phase_step": 600, "ce": 0.06748910248279572, "kl": 18.906661987304688, "loss": 0.3510890007019043, "beta": 0.015, "lr": 0.0005297056274847714, "elapsed_seconds": 15.053799800007255}
+{"phase": 1, "step": 600, "phase_step": 600, "validation": {"sample_ce_nats_per_token": 0.06542161824663867, "mean_ce_nats_per_token": 0.014923784114536645, "kl_nats_per_token": 18.9542393366352}}
+{"phase": 1, "step": 800, "phase_step": 800, "ce": 0.06503978371620178, "kl": 16.44384765625, "loss": 0.3939167261123657, "beta": 0.02, "lr": 0.00047999999999999996, "elapsed_seconds": 20.37616369999887}
+{"phase": 1, "step": 900, "phase_step": 900, "validation": {"sample_ce_nats_per_token": 0.05588695815912394, "mean_ce_nats_per_token": 0.010904347158087451, "kl_nats_per_token": 15.747632890218743}}
+{"phase": 1, "step": 1000, "phase_step": 1000, "ce": 0.05149412900209427, "kl": 15.21690559387207, "loss": 0.35583221912384033, "beta": 0.02, "lr": 0.00042211657082460497, "elapsed_seconds": 25.714242100002593}
+{"phase": 1, "step": 1200, "phase_step": 1200, "ce": 0.05424826964735985, "kl": 14.635395050048828, "loss": 0.34695616364479065, "beta": 0.02, "lr": 0.00036, "elapsed_seconds": 31.092343600001186}
+{"phase": 1, "step": 1200, "phase_step": 1200, "validation": {"sample_ce_nats_per_token": 0.05035310931101175, "mean_ce_nats_per_token": 0.00917958438214527, "kl_nats_per_token": 14.63123659793268}}
+{"phase": 1, "step": 1400, "phase_step": 1400, "ce": 0.04222014546394348, "kl": 14.145398139953613, "loss": 0.32512810826301575, "beta": 0.02, "lr": 0.00029788342917539507, "elapsed_seconds": 36.22548310000275}
+{"phase": 1, "step": 1500, "phase_step": 1500, "validation": {"sample_ce_nats_per_token": 0.04378866011972964, "mean_ce_nats_per_token": 0.00736062859233259, "kl_nats_per_token": 14.1275142675715}}
+{"phase": 1, "step": 1600, "phase_step": 1600, "ce": 0.05075221136212349, "kl": 13.872071266174316, "loss": 0.32819363474845886, "beta": 0.02, "lr": 0.00023999999999999992, "elapsed_seconds": 41.597034000005806}
+{"phase": 1, "step": 1800, "phase_step": 1800, "ce": 0.047699473798274994, "kl": 13.523892402648926, "loss": 0.31817731261253357, "beta": 0.02, "lr": 0.0001902943725152286, "elapsed_seconds": 46.63906040000438}
+{"phase": 1, "step": 1800, "phase_step": 1800, "validation": {"sample_ce_nats_per_token": 0.040401569351793114, "mean_ce_nats_per_token": 0.006382352135159124, "kl_nats_per_token": 13.760505719392945}}
+{"phase": 1, "step": 2000, "phase_step": 2000, "ce": 0.043483905494213104, "kl": 13.506657600402832, "loss": 0.3136170506477356, "beta": 0.02, "lr": 0.00015215390309173475, "elapsed_seconds": 52.11177339999995}
+{"phase": 1, "step": 2100, "phase_step": 2100, "validation": {"sample_ce_nats_per_token": 0.0388337107715956, "mean_ce_nats_per_token": 0.005737942715371064, "kl_nats_per_token": 13.455340867341171}}
+{"phase": 1, "step": 2200, "phase_step": 2200, "ce": 0.04720855876803398, "kl": 13.242594718933105, "loss": 0.3120604455471039, "beta": 0.02, "lr": 0.0001281778016906236, "elapsed_seconds": 57.581526800000574}
+{"phase": 1, "step": 2400, "phase_step": 2400, "ce": 0.03543487563729286, "kl": 12.999038696289062, "loss": 0.29541563987731934, "beta": 0.02, "lr": 0.00011999999999999999, "elapsed_seconds": 62.389634300008765}
+{"phase": 1, "step": 2400, "phase_step": 2400, "validation": {"sample_ce_nats_per_token": 0.03842552630523468, "mean_ce_nats_per_token": 0.004984822479147643, "kl_nats_per_token": 13.220435966821162}}
+{"phase": 2, "step": 2401, "phase_step": 1, "ce": 0.031146828085184097, "kl": 13.100881576538086, "loss": 0.29316446185112, "beta": 0.02, "lr": 9.999969157525884e-06, "elapsed_seconds": 62.5480993000092}
+{"phase": 2, "step": 2600, "phase_step": 200, "ce": 0.03900919482111931, "kl": 13.132898330688477, "loss": 0.30166715383529663, "beta": 0.02, "lr": 0.00017656854249492381, "elapsed_seconds": 67.94863610000175}
+{"phase": 2, "step": 2600, "phase_step": 200, "validation": {"sample_ce_nats_per_token": 0.03803605459783779, "mean_ce_nats_per_token": 0.004993366243255817, "kl_nats_per_token": 13.165557813029901}}
+{"phase": 2, "step": 2800, "phase_step": 400, "ce": 0.04242807626724243, "kl": 12.867555618286133, "loss": 0.29977917671203613, "beta": 0.02, "lr": 0.00012000000000000003, "elapsed_seconds": 72.95783490000758}
+{"phase": 2, "step": 2800, "phase_step": 400, "validation": {"sample_ce_nats_per_token": 0.03835291294336804, "mean_ce_nats_per_token": 0.005126974890111745, "kl_nats_per_token": 12.967666022248757}}
+{"phase": 2, "step": 3000, "phase_step": 600, "ce": 0.030812185257673264, "kl": 12.780356407165527, "loss": 0.2864193022251129, "beta": 0.02, "lr": 6.34314575050762e-05, "elapsed_seconds": 77.78388070000801}
+{"phase": 2, "step": 3000, "phase_step": 600, "validation": {"sample_ce_nats_per_token": 0.03834908660278044, "mean_ce_nats_per_token": 0.004931260343988894, "kl_nats_per_token": 12.839336039064266}}
+{"phase": 2, "step": 3200, "phase_step": 800, "ce": 0.03398623317480087, "kl": 12.801149368286133, "loss": 0.2900092303752899, "beta": 0.02, "lr": 4e-05, "elapsed_seconds": 82.73152560000017}
+{"phase": 2, "step": 3200, "phase_step": 800, "validation": {"sample_ce_nats_per_token": 0.040368524310331715, "mean_ce_nats_per_token": 0.004795286441636643, "kl_nats_per_token": 12.669799777088514}}

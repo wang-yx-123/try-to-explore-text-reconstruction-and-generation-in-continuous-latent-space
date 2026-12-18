@@ -1,0 +1,13 @@
+{
+  "completed_updates": 3200,
+  "stage1_best_step": 2400,
+  "stage1_best_validation_sample_ce": 0.03044720385836674,
+  "last_validation": {
+    "sample_ce_nats_per_token": 0.034406983683350274,
+    "mean_ce_nats_per_token": 0.001657445292425075,
+    "kl_nats_per_token": 13.33601880610121
+  },
+  "elapsed_seconds": 101.2023901000066,
+  "peak_cuda_allocated_mib": 140.62109375,
+  "final_checkpoint_sha256": "2a820b222215b8522747faeb2a32d79041e78b45cfbac7b0226e6c7642e0813e"
+}

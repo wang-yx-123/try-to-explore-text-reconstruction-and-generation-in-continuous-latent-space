@@ -1,0 +1,88 @@
+{
+  "language": "fr",
+  "config": {
+    "vocab_size": 1024,
+    "max_length": 64,
+    "width": 128,
+    "layers": 2,
+    "heads": 4,
+    "latent_dim": 64,
+    "dropout": 0.1
+  },
+  "data": {
+    "directory": "D:\\大学上课文件\\科研老师\\欧智坚\\text_vqgan\\data\\fr_books",
+    "dataset_identity": {
+      "tokenizer.json": "0bf75a1f68b4eb7b6196a7800921dfdc2cc3c4aa560b027f3184cf565770e976",
+      "train.jsonl": "f81c5e04bf3dcff2161c7cbe42f352dd630be26bd3bbfebce41005b6bb618315",
+      "validation.jsonl": "2324fa956b40b73efbea7bc7643209b3d0b51f92d24c1b5304c4beab37e67d12",
+      "test.jsonl": "6ccee36c55be83a4cc10621359f72337aaca1f8076bdaca6eb74d5ade4eb3264"
+    },
+    "dataset_name": "Helsinki-NLP/opus_books",
+    "data_revision": "1f9f6191d0e91a3c539c2595e2fe48fc1420de9b",
+    "counts": {
+      "test": 562,
+      "validation": 567,
+      "train": 4501
+    },
+    "tokens_including_eos": {
+      "train": 146422,
+      "validation": 19176,
+      "test": 17919
+    },
+    "previous_run_dataset_identity_verified": [
+      "fr_reconstruction",
+      "fr_control",
+      "fr_gan"
+    ]
+  },
+  "seed": 42,
+  "batch_size": 32,
+  "gradient_accumulation": 1,
+  "parameters": {
+    "encoder": 552576,
+    "decoder": 545408,
+    "total": 1097984
+  },
+  "sampling": "uniform with replacement; sampler reset to the same seed for each phase",
+  "optimizer": "AdamW",
+  "betas": [
+    0.9,
+    0.95
+  ],
+  "weight_decay": 0.01,
+  "grad_norm_clip": 1.0,
+  "lr_min_factor": 0.2,
+  "beta": 0.02,
+  "beta_warmup_steps": 800,
+  "phases": [
+    {
+      "steps": 2400,
+      "peak_lr": 0.0006,
+      "lr_warmup_steps": 50,
+      "eval_every": 300
+    },
+    {
+      "steps": 800,
+      "peak_lr": 0.0002,
+      "lr_warmup_steps": 20,
+      "eval_every": 200
+    }
+  ],
+  "validation_sentences": 256,
+  "validation_seeds": [
+    30517,
+    30518
+  ],
+  "selection": "phase 1: lowest validation sampled CE; phase 2: terminal weights",
+  "dtype": "float32",
+  "device": "cuda",
+  "torch": "2.13.0+cu126",
+  "cuda_build": "12.6",
+  "tokenizers": "0.23.3",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "source_sha256": {
+    "D:\\大学上课文件\\科研老师\\欧智坚\\text_vae\\train_vae.py": "10b4820fc0a1eee84e6c68d20f6f3db94904817c6792f95bc1e7370dfc8a5b71",
+    "D:\\大学上课文件\\科研老师\\欧智坚\\text_vae\\vae_model.py": "6fa19e7cbf92fe7e7f9e82b92eb6160462e5da83d8dd62a3a9353a9605dbac70",
+    "D:\\大学上课文件\\科研老师\\欧智坚\\text_vqgan\\data.py": "f8aa5f013bf74266b0ea194432be87da4247efc179b8b5a1cc96494e1d0a8023"
+  }
+}

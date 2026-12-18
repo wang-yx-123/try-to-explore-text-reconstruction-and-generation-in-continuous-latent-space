@@ -1,0 +1,207 @@
+{
+  "language": "en",
+  "checkpoint_step": 3200,
+  "checkpoint_sha256": "819a3498182fbab213d40f2bbbefcc5591bd6c1139ab8a0872adb5995c168c45",
+  "dataset_identity": {
+    "tokenizer.json": "e178212594048188863091c96914a9500f3381e833b44d9b20d2e28fe477ec31",
+    "train.jsonl": "5db42ffbaf17b8a7f5f5b39af28217239447d946b4c1c350037fc8ad39c70e83",
+    "validation.jsonl": "b117bcffbcbd34626d54caf1d73e82221850cf78089f6cbca53f4a8fc51e8048",
+    "test.jsonl": "cffb37356a9bfc5f79e53702e44076ee9132d35b047c476938e49a9208f5de3a"
+  },
+  "split": "test",
+  "sentences": 564,
+  "target_tokens_including_eos": 19841,
+  "batch_size": 32,
+  "sampling": "eight independent latent draws per sentence followed by greedy token decoding",
+  "reconstructions": {
+    "posterior_mean": {
+      "sentences": 564,
+      "exact_sentences": 558,
+      "reference_characters": 53000,
+      "character_edits": 22,
+      "sentences_with_replacement_character": 5,
+      "exact_match": 0.9893617021276596,
+      "character_error_rate": 0.0004150943396226415,
+      "target_tokens_including_eos": 19841,
+      "correct_tokens": 19835,
+      "token_accuracy": 0.9996975958873041,
+      "cross_entropy_nats_per_token": 0.00344607968345325
+    },
+    "posterior_sample_average": {
+      "token_accuracy": 0.9930384053223124,
+      "exact_match": 0.7896719858156028,
+      "character_error_rate": 0.01022877358490566,
+      "cross_entropy_nats_per_token": 0.033951213250362815,
+      "exact_sentences": 3563,
+      "sentence_evaluations": 4512,
+      "per_draw_range": {
+        "token_accuracy": [
+          0.9922886951262537,
+          0.9938511163751828
+        ],
+        "exact_match": [
+          0.7659574468085106,
+          0.8138297872340425
+        ],
+        "character_error_rate": [
+          0.008490566037735849,
+          0.014433962264150944
+        ],
+        "cross_entropy_nats_per_token": [
+          0.031482222123369805,
+          0.03564292210183385
+        ]
+      }
+    },
+    "posterior_draws": [
+      {
+        "seed": 2026120601,
+        "sentences": 564,
+        "exact_sentences": 444,
+        "reference_characters": 53000,
+        "character_edits": 450,
+        "sentences_with_replacement_character": 4,
+        "exact_match": 0.7872340425531915,
+        "character_error_rate": 0.008490566037735849,
+        "target_tokens_including_eos": 19841,
+        "correct_tokens": 19703,
+        "token_accuracy": 0.9930447054079935,
+        "cross_entropy_nats_per_token": 0.03466137719306967
+      },
+      {
+        "seed": 2026120602,
+        "sentences": 564,
+        "exact_sentences": 438,
+        "reference_characters": 53000,
+        "character_edits": 661,
+        "sentences_with_replacement_character": 5,
+        "exact_match": 0.776595744680851,
+        "character_error_rate": 0.012471698113207547,
+        "target_tokens_including_eos": 19841,
+        "correct_tokens": 19690,
+        "token_accuracy": 0.9923894964971524,
+        "cross_entropy_nats_per_token": 0.03459833644161145
+      },
+      {
+        "seed": 2026120603,
+        "sentences": 564,
+        "exact_sentences": 450,
+        "reference_characters": 53000,
+        "character_edits": 765,
+        "sentences_with_replacement_character": 5,
+        "exact_match": 0.7978723404255319,
+        "character_error_rate": 0.014433962264150944,
+        "target_tokens_including_eos": 19841,
+        "correct_tokens": 19702,
+        "token_accuracy": 0.9929943047225442,
+        "cross_entropy_nats_per_token": 0.03372794580486031
+      },
+      {
+        "seed": 2026120604,
+        "sentences": 564,
+        "exact_sentences": 456,
+        "reference_characters": 53000,
+        "character_edits": 475,
+        "sentences_with_replacement_character": 5,
+        "exact_match": 0.8085106382978723,
+        "character_error_rate": 0.008962264150943396,
+        "target_tokens_including_eos": 19841,
+        "correct_tokens": 19719,
+        "token_accuracy": 0.9938511163751828,
+        "cross_entropy_nats_per_token": 0.03246973815521137
+      },
+      {
+        "seed": 2026120605,
+        "sentences": 564,
+        "exact_sentences": 432,
+        "reference_characters": 53000,
+        "character_edits": 543,
+        "sentences_with_replacement_character": 5,
+        "exact_match": 0.7659574468085106,
+        "character_error_rate": 0.010245283018867924,
+        "target_tokens_including_eos": 19841,
+        "correct_tokens": 19688,
+        "token_accuracy": 0.9922886951262537,
+        "cross_entropy_nats_per_token": 0.03564292210183385
+      },
+      {
+        "seed": 2026120606,
+        "sentences": 564,
+        "exact_sentences": 437,
+        "reference_characters": 53000,
+        "character_edits": 484,
+        "sentences_with_replacement_character": 5,
+        "exact_match": 0.774822695035461,
+        "character_error_rate": 0.009132075471698113,
+        "target_tokens_including_eos": 19841,
+        "correct_tokens": 19696,
+        "token_accuracy": 0.9926919006098482,
+        "cross_entropy_nats_per_token": 0.0348434110819996
+      },
+      {
+        "seed": 2026120607,
+        "sentences": 564,
+        "exact_sentences": 447,
+        "reference_characters": 53000,
+        "character_edits": 453,
+        "sentences_with_replacement_character": 5,
+        "exact_match": 0.7925531914893617,
+        "character_error_rate": 0.008547169811320754,
+        "target_tokens_including_eos": 19841,
+        "correct_tokens": 19706,
+        "token_accuracy": 0.9931959074643415,
+        "cross_entropy_nats_per_token": 0.03418375310094647
+      },
+      {
+        "seed": 2026120608,
+        "sentences": 564,
+        "exact_sentences": 459,
+        "reference_characters": 53000,
+        "character_edits": 506,
+        "sentences_with_replacement_character": 5,
+        "exact_match": 0.8138297872340425,
+        "character_error_rate": 0.009547169811320755,
+        "target_tokens_including_eos": 19841,
+        "correct_tokens": 19719,
+        "token_accuracy": 0.9938511163751828,
+        "cross_entropy_nats_per_token": 0.031482222123369805
+      }
+    ]
+  },
+  "historical": {
+    "vq": {
+      "sentences": 564,
+      "exact_sentences": 55,
+      "reference_characters": 53000,
+      "character_edits": 8037,
+      "sentences_with_replacement_character": 0,
+      "exact_match": 0.0975177304964539,
+      "character_error_rate": 0.15164150943396226,
+      "token_accuracy": 0.9047427045007812,
+      "cross_entropy_nats_per_token": 0.3260849873437185,
+      "phase2_checkpoint_step": 800,
+      "parameters": 1155264,
+      "run_directory": "D:\\大学上课文件\\科研老师\\欧智坚\\text_vqgan\\runs\\en_opus100_control",
+      "metrics_sha256": "7236ef992b4f5e00b821939a8e11a3d73448e62ff276fb5670b7bd53007e1b69",
+      "outputs_sha256": "8efc8d6d6a1898a991c6c644d9135101e269a5624f481b486ecc8d0faa49081d",
+      "checkpoint_sha256": "8cd0db6401e328ea532e86d42fcc4a2479117f58cf7f704812c6c200857f7f94"
+    },
+    "vq_gan": {
+      "sentences": 564,
+      "exact_sentences": 59,
+      "reference_characters": 53000,
+      "character_edits": 8007,
+      "sentences_with_replacement_character": 0,
+      "exact_match": 0.10460992907801418,
+      "character_error_rate": 0.1510754716981132,
+      "token_accuracy": 0.9057507182097676,
+      "cross_entropy_nats_per_token": 0.32421784097884826,
+      "phase2_checkpoint_step": 800,
+      "parameters": 1155264,
+      "run_directory": "D:\\大学上课文件\\科研老师\\欧智坚\\text_vqgan\\runs\\en_opus100_gan",
+      "metrics_sha256": "b368906a62facc1b3b4b95ef11d80b7800bedf546c539c237f264fda9c1a0425",
+      "outputs_sha256": "cda6bff5fa581d7c3bc997a07a252d0fba5950ce859f27b333e52a09d88de822",
+      "checkpoint_sha256": "9df299fd61818e382ab50738eb4f5fa7c589938b7c7ee9aa6ac38896eeab9321"
+    }
+  }
+}
